@@ -31,3 +31,19 @@ _(Pflichtfelder sind mit * gekennzeichnet)_
 ## 7. Unter Videos(9) kann ein Videolink(10) mit Kurzbeschreibung hinzugefügt werden. Mittel Erstellen(11) wird das Video eingefügt. 
 
 ![BeschreibungsText Siebter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/7md.jpg)
+
+## 8. Man kann nach diesem Schema auch mehrere Videos/ Bilder hinzufügen(12). 
+
+![BeschreibungsText Achter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/8md.jpg)
+
+## 9. Unter dem Menüpunkt Übersetzungen(13) kann die Sprache(14) festegelgt werden.
+
+![BeschreibungsText Neunte Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/9md.jpg)
+
+## 10. Sprache auswählen(15).
+
+![BeschreibungsText Zehnter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/10md.jpg)
+
+## 11. Mit Klick auf Übernehmen(16) wird die Organisation erstellt.
+
+![BeschreibungsText Elfter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/11md.jpg)
