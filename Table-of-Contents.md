@@ -1,3 +1,3 @@
 ## Overview
 
-[[#201 How to approve an organisation]]
+[[Wie lasse ich einen Anbieter zu?]]
