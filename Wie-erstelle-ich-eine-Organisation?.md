@@ -1,4 +1,4 @@
-### Siehe auch: _Wie bewerbe ich mich für Organisation_ LINKFEHLT
+_### Siehe auch: _Wie bewerbe ich mich für eine Organisation_ LINKFEHLT_
 
 ## 1. Nach dem Anmelden auf Aktion(1) klicken.
 
