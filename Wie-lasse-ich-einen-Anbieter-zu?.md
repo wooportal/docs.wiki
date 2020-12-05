@@ -1,4 +1,4 @@
-### Siehe auch: _Wie werde ich Anbieter_ LINKFEHLT
+_Siehe auch: _Wie werde ich Anbieter_ LINKFEHLT_
 
 ## 1. Unter Administration (1) den Unterpunkt Organisation (2) auswählen
 
