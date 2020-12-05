@@ -49,3 +49,15 @@ _Plichtfelder sind mit * gekennzeichnet._
 ## 12. In dem Menüpunkt Termine(19) wird für die zu erstellende Aktivität der Turnus festgelegt(20). Mit Klick auf “Termine erstellen”(21) wird der Termin übernommen.
 
 ![BeschreibungsText ZwölfterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/12md.jpg)
+
+## 13. Zur Kontrolle wird der erstellte Termin im Pflichtfeld “Termine”(22) nun angezeigt und kann mit Klick auf "X" gelöscht werden. Mit “Weiter”(23) geht es zum letzten Punkt.
+
+![BeschreibungsText DreizehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/13md.jpg)
+
+## 14. Unter dem Menüpunkt Übersetzungen(24) kann die Sprache(25) festegelgt werden.
+
+![BeschreibungsText VierzehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/14md.jpg)
+
+## 15. Mit Klick auf Übernehmen(26) wird die Aktivität erstellt.
+
+![BeschreibungsText FünfzehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/15md.jpg)
