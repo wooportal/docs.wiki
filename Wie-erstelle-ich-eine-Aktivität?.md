@@ -3,3 +3,41 @@ _Siehe auch: _Wie bewerbe ich mich für eine Organisation_ LINKFEHLT_
 ## 1. Nach dem Anmelden unter Aktionen(1) auf Aktivität erstellen(2) klicken.
 
 ![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/1md.jpg)
+
+## 2. Unter Stammdaten(3) können bereits vorhandene Benutzerkontaktdaten mit Klick übernommen werden.
+
+![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/2md.jpg)
+
+## 3. Nach Klick auf Benutzerkontaktdaten übernehmen(5) werden vorhandene Daten in den Stammdaten eingetragen(6).
+
+![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/3md.jpg)
+
+## 4. Die Organisation kann mittels Dropdown-Menü(7) ausgewählt werden.
+
+![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/4md.jpg)
+
+## 5. Nach Auswahl einer Organisation können Organisationskontaktdaten(8) äquivalent zu den Benutzerkontaktdaten übernommen werden
+
+![BeschreibungsText Fünfter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/5md.jpg)
+
+## 6. Nach Klick auf Organisationskontaktdaten übernehmen(9) werden vorhandene Daten in den Stammdaten eingetragen(10).
+
+![BeschreibungsText Sechster Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/6md.jpg)
+
+## 7. Die Kategorie kann mittels Dropdown-Menü(10) ausgewählt werden.
+
+![BeschreibungsText Siebter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/7md.jpg)
+
+## 8. Eine oder mehrere Zielgruppen können mittels Dropdown-Menü(11) ausgewählt werden.
+
+![BeschreibungsText Achter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/8md.jpg)
+
+## 9. Unter Adresse(12) können die Adressdaten eingetragen werden.
+
+_Plichtfelder sind mit * gekennzeichnet._
+
+![BeschreibungsText Neunter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/9md.jpg)
+
+## 10. Unter Bilder (13) 
+
+![BeschreibungsText ZehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/10md.jpg)
