@@ -1,4 +1,4 @@
-### Siehe auch: _Wie bewerbe ich mich für Organisation_ LINKFEHLT
+### Siehe auch: _Wie bewerbe ich mich für eine Organisation_ LINKFEHLT
 
 ## 1. Nach dem Anmelden unter Aktionen(1) auf Aktivität erstellen(2) klicken.
 
