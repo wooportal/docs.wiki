@@ -1,4 +1,4 @@
-# Wie lasse ich einen Anbieter zu?
+### Siehe auch: _Wie werde ich Anbieter_ LINKFEHLT
 
 ## 1. Unter Administration (1) den Unterpunkt Organisation (2) auswählen
 
