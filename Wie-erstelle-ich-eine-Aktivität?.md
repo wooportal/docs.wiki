@@ -38,6 +38,14 @@ _Plichtfelder sind mit * gekennzeichnet._
 
 ![BeschreibungsText Neunter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/9md.jpg)
 
-## 10. Unter Bilder (13) 
+## 10. Unter Bilder(13) kann mittels "Drag and Drop" oder Klick auf "Bild auswählen" ein Bild ausgewählt werden. Anschließend das Bild aus dem Explorerfenster suchen(14). Und mit Erstellen(15) bestätigen.
 
 ![BeschreibungsText ZehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/10md.jpg)
+
+## 11. Das erstellte Bild kann mit “Löschen”(16) auch nachträglich entfernt werden oder mit Klick auf “Bearbeiten”(17) geändert werden. Es können auch weitere Bilder nach dem selben Schema hochgeladen werden(18).
+
+![BeschreibungsText ElfterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/11md.jpg)
+
+## 12. In dem Menüpunkt Termine(19) wird für die zu erstellende Aktivität der Turnus festgelegt(20). Mit Klick auf “Termine erstellen”(21) wird der Termin übernommen.
+
+![BeschreibungsText ZwölfterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/12md.jpg)
