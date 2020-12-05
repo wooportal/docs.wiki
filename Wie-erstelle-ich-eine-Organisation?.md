@@ -8,11 +8,15 @@
 
 ![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/2md.jpg)
 
-## 3. Stammdaten(3) mit Daten befüllen und mit Weiter bestätigen. _(Pflichtfelder sind mit * gekennzeichnet)_
+## 3. Stammdaten(3) mit Daten befüllen und mit Weiter bestätigen. 
+
+_(Pflichtfelder sind mit * gekennzeichnet)_
 
 ![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/3md.jpg)
 
-## 4. Adressdaten(4) eingeben und mit Weiter bestätigen. _(Pflichtfelder sind mit * gekennzeichnet)_
+## 4. Adressdaten(4) eingeben und mit Weiter bestätigen. 
+
+_(Pflichtfelder sind mit * gekennzeichnet)_
 
 ![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/4md.jpg)
 
@@ -23,3 +27,7 @@
 ## 6. "Erstellen"(8) drücken. 
 
 ![BeschreibungsText Sechster Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/6md.jpg)
+
+## 7. Unter Videos(9) kann ein Videolink(10) mit Kurzbeschreibung hinzugefügt werden. Mittel Erstellen(11) wird das Video eingefügt. 
+
+![BeschreibungsText Siebter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/7md.jpg)
