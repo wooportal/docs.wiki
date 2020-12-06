@@ -38,7 +38,7 @@ _Plichtfelder sind mit * gekennzeichnet._
 
 ![BeschreibungsText Neunter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/9md.jpg)
 
-## 10. Unter Bilder(13) kann mittels "Drag and Drop" oder Klick auf "Bild auswählen" ein Bild ausgewählt werden. Anschließend das Bild aus dem Explorerfenster suchen(14). Und mit Erstellen(15) bestätigen.
+### 10. Unter Bilder(13) kann mittels "Drag and Drop" oder Klick auf "Bild auswählen" ein Bild ausgewählt werden. Anschließend das Bild aus dem Explorerfenster suchen(14). Und mit Erstellen(15) bestätigen.
 
 ![BeschreibungsText ZehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/10md.jpg)
 
