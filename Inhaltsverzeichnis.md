@@ -1,6 +1,6 @@
 [[Wie registriere ich mich?]]
 
-[[Wie einer Organisation beitreten?]]
+[[Wie trete ich einer Organisation bei?]]
 
 [[Wie erstelle ich eine Aktivität?]]
 
