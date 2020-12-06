@@ -12,6 +12,10 @@ _(Mehrfachauswahl ist möglich)_
 
 ![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/registerUser/3md.jpg)
 
-## 4. Es gibt zusätzlich die Möglichkeiten über Checkbox auswahl - eine Organisation zu erstellen(6) und/ oder Blogger zu werden. Die Registrierung wird abgeschlossen mit Klick auf Registrieren(7).
+## 4. Es gibt zusätzlich die Möglichkeiten über Checkbox-Auswahl - eine Organisation zu erstellen(6) und/ oder Blogger zu werden. Die Registrierung wird abgeschlossen mit Klick auf Registrieren(7).
 
 ![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/registerUser/4md.jpg)
+
+## 5. Nach erfolgreicher Registrierung landet man im erstellten Benutzerkonto(7).
+
+![BeschreibungsText Fünfter Schritt](https://github.com/wooportal/docs/blob/master/Images/registerUser/5md.jpg)
