@@ -1,5 +1,7 @@
 [[Wie registriere ich mich?]]
 
+[[Welche Rollen gibt es?]]
+
 [[Wie trete ich einer Organisation bei?]]
 
 [[Wie erstelle ich eine Aktivität?]]
