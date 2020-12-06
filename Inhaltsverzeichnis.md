@@ -1,7 +1,14 @@
-[[Wie lasse ich einen Anbieter zu?]]
+[[Wie registriere ich mich?]]
 
-[[Wie erstelle ich eine Organisation?]]
+[[Wie einer Organisation beitreten?]]
 
 [[Wie erstelle ich eine Aktivität?]]
 
-[[Wie einer Organisation beitreten?]]
+[[Wie erstelle ich eine Organisation?]]
+
+[[Wie lasse ich einen Anbieter zu?]]
+
+
+
+
+
