@@ -1,17 +1,17 @@
-## 1. Im Benutzerkonto auf Aktionen(1) und anschließend auf Organisation beitreten(2) klicken.
+### 1. Im Benutzerkonto auf Aktionen(1) und anschließend auf Organisation beitreten(2) klicken.
 
 ![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/1md.jpg)
 
-## 2. In der Auswahlmaske(3) können bereits vorhandene Organisationen ausgewählt werden(4).
+### 2. In der Auswahlmaske(3) können bereits vorhandene Organisationen ausgewählt werden(4).
 
 _(Mehrfachauswahl ist möglich)_
 
 ![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/2md.jpg)
 
-## 3. Nach der Auswahl ein oder mehrerer Organisationen(5) die Auswahl mit Organisation beitreten(6) bestätigen.
+### 3. Nach der Auswahl ein oder mehrerer Organisationen(5) die Auswahl mit Organisation beitreten(6) bestätigen.
 
 ![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/3md.jpg)
 
-## 4. Im Benutzerkonto unter Organisationen(7) finden sich nun alle Organisationen denen der Benutzer beigetreten ist(8). Nach Bestätigung der Organisation schaltet sich der Regler(9) auf zugelassen.
+### 4. Im Benutzerkonto unter Organisationen(7) finden sich nun alle Organisationen denen der Benutzer beigetreten ist(8). Nach Bestätigung der Organisation schaltet sich der Regler(9) auf zugelassen.
 
 ![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/4md.jpg)
