@@ -1,4 +1,4 @@
-## Welche Arten von Nutzern gibt es im Portal?
+### Welche Arten von Nutzern gibt es im Portal?
 
 **Applikationsadministratoren / Superadmin:** Superadmins bzw. Applikationsadministratoren sind Benutzer, die die Hoheit über alle Funktionen und Inhalte der Anwendung haben. Zudem können sie anwendungsrelevante Stammdaten verwalten und anderen Benutzern Rechte und Rollen zuweisen. Diese Nutzer können, User löschen, Organisationen anlegen und bestätigen, Adressen ändern und Blogs, Aktivitäten sowie Portalsinhalte und Einstellungen bearbeiten.
 
