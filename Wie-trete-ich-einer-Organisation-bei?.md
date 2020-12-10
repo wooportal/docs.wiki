@@ -2,14 +2,17 @@ Voraussetzungen:
 * Rolle: _mind. Registrierter Benutzer_  [[Wie registriere ich mich?]]
 
 
-### 1. In der Ansicht des Benutzerkontos
+### 1. Übersicht des Benutzerkontos
 
 * Im Benutzerkonto auf Aktionen(1) klicken.
 * Auf Organisation beitreten(2) klicken.
 
 ![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/1md.jpg)
 
-### 2. In der Auswahlmaske(3) können bereits vorhandene Organisationen ausgewählt werden(4).
+### 2. Organisation auswählen
+
+* Mit Klick auf die Auswahlmaske(3) 
+* Auswahl der vorhandenen Organisationen(4).
 
 _(Mehrfachauswahl ist möglich)_
 
