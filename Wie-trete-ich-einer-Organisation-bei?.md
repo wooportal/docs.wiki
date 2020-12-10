@@ -18,10 +18,17 @@ _(Mehrfachauswahl ist möglich)_
 
 ![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/2md.jpg)
 
-### 3. Nach der Auswahl ein oder mehrerer Organisationen(5) die Auswahl mit Organisation beitreten(6) bestätigen.
+### 3. Organisationen bestätigen
+
+* Nach der Auswahl ein oder mehrerer Organisationen(5)
+* Muss die Auswahl mit Organisation beitreten(6) bestätigen.
 
 ![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/3md.jpg)
 
-### 4. Im Benutzerkonto unter Organisationen(7) finden sich nun alle Organisationen denen der Benutzer beigetreten ist(8). Nach Bestätigung der Organisation schaltet sich der Regler(9) auf zugelassen.
+### 4. Übersicht und Kontrolle
+
+* Im Benutzerkonto unter Organisationen(7) 
+* Befinden sich alle Organisationen denen der Benutzer beigetreten ist(8)
+* Nach Bestätigung der Organisation schaltet sich der Regler(9) auf zugelassen.
 
 ![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/4md.jpg)
