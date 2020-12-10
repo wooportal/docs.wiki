@@ -1,6 +1,8 @@
-Voraussetzungen:
-* Rolle: _mind. Registrierter Benutzer_  [[Wie registriere ich mich?]]
+**Voraussetzungen:**
 
+**Rolle:** mind. Registrierter Benutzer _siehe [[Wie registriere ich mich?]]_
+
+***
 
 ### 1. Übersicht des Benutzerkontos
 
