@@ -1,49 +1,61 @@
-_Siehe auch: _Wie bewerbe ich mich für eine Organisation_ LINKFEHLT_
+### Voraussetzungen
 
-### 1. Nach dem Anmelden auf Aktion(1) klicken.
+* **Rolle:** Mindestens Registrierter Benutzer _(siehe auch: [[Wie registriere ich mich?]])_
 
-![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/1md.jpg)
+***
 
-### 2. Auf Organisation erstellen(2) klicken. 
+### 1. Übersicht des Benutzerkontos
 
-![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/2md.jpg)
+* Nach dem Anmelden auf Aktion (1) klicken
 
-### 3. Stammdaten(3) mit Daten befüllen und mit Weiter bestätigen. 
+<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/1md.jpg)</kbd>
 
-_(Pflichtfelder sind mit * gekennzeichnet)_
+### 2. Aktionsmenü
 
-![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/3md.jpg)
+* Im Aktionsmenü auf Organisation erstellen (2) klicken
 
-### 4. Adressdaten(4) eingeben und mit Weiter bestätigen. 
+<kbd>![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/2md.jpg)</kbd>
 
-_(Pflichtfelder sind mit * gekennzeichnet)_
+### 3. Organisationsstammdaten eintragen
 
-![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/4md.jpg)
+* Stammdaten (3) mit Daten befüllen und mit Weiter bestätigen, Pflichtfelder sind mit * gekennzeichnet
 
-### 5. Unter Bilder(5) kann mittels "Drag and Drop" oder Klick(6) ein Bild ausgewählt werden. Bild aus dem Explorerfenster suchen(7). 
+<kbd>![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/3md.jpg)</kbd>
 
-![BeschreibungsText Fünfter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/5md.jpg)
+### 4. Organisationsadressdaten eintragen
+
+* Adressdaten (4) eingeben und mit Weiter bestätigen, Pflichtfelder sind mit * gekennzeichnet
+
+<kbd>![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/4md.jpg)</kbd>
+
+### 5. Bild auswählen
+
+* Unter Bilder (5) werden Organisationsbilder verwaltet
+* Mittels "Drag and Drop" oder Klick (6) kann ein Bild ausgewählt werden
+* Das gewünschte Bild aus dem Explorerfenster suchen (7).
+
+<kbd>![BeschreibungsText Fünfter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/5md.jpg)</kbd>
 
 ### 6. "Erstellen"(8) drücken. 
 
-![BeschreibungsText Sechster Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/6md.jpg)
+<kbd>![BeschreibungsText Sechster Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/6md.jpg)</kbd>
 
 ### 7. Unter Videos(9) kann ein Videolink(10) mit Kurzbeschreibung hinzugefügt werden. Mittel Erstellen(11) wird das Video eingefügt. 
 
-![BeschreibungsText Siebter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/7md.jpg)
+<kbd>![BeschreibungsText Siebter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/7md.jpg)</kbd>
 
 ### 8. Man kann nach diesem Schema auch mehrere Videos/ Bilder hinzufügen(12). 
 
-![BeschreibungsText Achter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/8md.jpg)
+<kbd>![BeschreibungsText Achter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/8md.jpg)</kbd>
 
 ### 9. Unter dem Menüpunkt Übersetzungen(13) kann die Sprache(14) festegelgt werden.
 
-![BeschreibungsText Neunte Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/9md.jpg)
+<kbd>![BeschreibungsText Neunte Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/9md.jpg)</kbd>
 
 ### 10. Sprache auswählen(15).
 
-![BeschreibungsText Zehnter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/10md.jpg)
+<kbd>![BeschreibungsText Zehnter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/10md.jpg)</kbd>
 
 ### 11. Mit Klick auf Übernehmen(16) wird die Organisation erstellt.
 
-![BeschreibungsText Elfter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/11md.jpg)
+<kbd>![BeschreibungsText Elfter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/11md.jpg)</kbd>
