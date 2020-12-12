@@ -36,26 +36,41 @@
 
 <kbd>![BeschreibungsText Fünfter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/5md.jpg)</kbd>
 
-### 6. "Erstellen"(8) drücken. 
+### 6. Bildauswahl besätigen
+
+* Die Auswahl mit Klick auf Erstellen (8) bestätigen 
 
 <kbd>![BeschreibungsText Sechster Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/6md.jpg)</kbd>
 
-### 7. Unter Videos(9) kann ein Videolink(10) mit Kurzbeschreibung hinzugefügt werden. Mittel Erstellen(11) wird das Video eingefügt. 
+### 7. Video auswählen
+
+* Im Menüpunkt Videos (9) können ein oder mehrere Videos hinzugefügt werden 
+* Der Videolink wird unter (10) eingetragen
+* Durch Klick auf Erstellen (11) wird das Video eingefügt 
 
 <kbd>![BeschreibungsText Siebter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/7md.jpg)</kbd>
 
-### 8. Man kann nach diesem Schema auch mehrere Videos/ Bilder hinzufügen(12). 
+### 8. Video bearbeiten
+
+* Man kann nach diesem Schema auch mehrere Videos/ Bilder hinzufügen (12) bzw. bearbeiten 
 
 <kbd>![BeschreibungsText Achter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/8md.jpg)</kbd>
 
-### 9. Unter dem Menüpunkt Übersetzungen(13) kann die Sprache(14) festegelgt werden.
+### 9. Übersetzung und Sprache auswählen
+
+* Unter dem Menüpunkt Übersetzungen (13) kann die Sprache der Organisation festegelgt werden
+* Die Auswahl der Sprache (14) erfolgt über DropDown-Menü
 
 <kbd>![BeschreibungsText Neunte Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/9md.jpg)</kbd>
 
-### 10. Sprache auswählen(15).
+### 10. Sprache auswählen
+
+* Die Auswahl der Sprache (15) erfolgt über DropDown-Menü
 
 <kbd>![BeschreibungsText Zehnter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/10md.jpg)</kbd>
 
-### 11. Mit Klick auf Übernehmen(16) wird die Organisation erstellt.
+### 11. Organisation übernehmen
+
+* Mit Klick auf Übernehmen (16) wird die Organisation erstellt
 
 <kbd>![BeschreibungsText Elfter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/11md.jpg)</kbd>
