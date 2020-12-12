@@ -1,63 +1,107 @@
-_Siehe auch: _Wie bewerbe ich mich für eine Organisation_ LINKFEHLT_
+### Voraussetzungen
 
-### 1. Nach dem Anmelden unter Aktionen(1) auf Aktivität erstellen(2) klicken.
+* **Rolle:** Mindestens Anbieter _(siehe auch: [[Welche Rollen gibt es?]])_
 
-![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/1md.jpg)
+***
 
-### 2. Unter Stammdaten(3) können bereits vorhandene Benutzerkontaktdaten mit Klick übernommen werden.
+### 1. Übersicht des Benutzerkontos
 
-![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/2md.jpg)
+* Im Benutzerkonto auf Aktionen (1) klicken
+* Auf Aktivität erstellen (2) klicken
 
-### 3. Nach Klick auf Benutzerkontaktdaten übernehmen(5) werden vorhandene Daten in den Stammdaten eingetragen(6).
+<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/1md.jpg))</kbd>
 
-![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/3md.jpg)
+### 2. Stammdaten eintragen
 
-### 4. Die Organisation kann mittels Dropdown-Menü(7) ausgewählt werden.
+* Unter Stammdaten (3) können allgemeine Daten zur Aktivität eingetragen werden
+* Mittels Klick auf Benutzerkontaktdaten übernehmen (4) werden Daten des angemeldeten Benutzer in die Maske übernommen
 
-![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/4md.jpg)
+<kbd>![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/2md.jpg)</kbd>
 
-### 5. Nach Auswahl einer Organisation können Organisationskontaktdaten(8) äquivalent zu den Benutzerkontaktdaten übernommen werden
+### 3. Übernahme von Benutzerkontaktdaten
 
-![BeschreibungsText Fünfter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/5md.jpg)
+* Nach Klick auf Benutzerkontaktdaten übernehmen (5) werden Daten des angemeldeten Benutzer in die Maske übernommen
+* Übernommene Daten finden sich bei (6) in den Stammdaten
 
-### 6. Nach Klick auf Organisationskontaktdaten übernehmen(9) werden vorhandene Daten in den Stammdaten eingetragen(10).
+<kbd>![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/3md.jpg)</kbd>
 
-![BeschreibungsText Sechster Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/6md.jpg)
+### 4. Organisation auswählen
 
-### 7. Die Kategorie kann mittels Dropdown-Menü(10) ausgewählt werden.
+* Es kann eine vorhandene Organisation kann mittels Dropdown-Menü (7) ausgewählt werden
 
-![BeschreibungsText Siebter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/7md.jpg)
+<kbd>![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/4md.jpg)</kbd>
 
-### 8. Eine oder mehrere Zielgruppen können mittels Dropdown-Menü(11) ausgewählt werden.
+### 5. Übernahme von Organisationskontaktdaten
 
-![BeschreibungsText Achter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/8md.jpg)
+* Nach Auswahl einer Organisation können Organisationskontaktdaten (8) äquivalent zu den Benutzerkontaktdaten übernommen werden
 
-### 9. Unter Adresse(12) können die Adressdaten eingetragen werden.
+<kbd>![BeschreibungsText Fünfter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/5md.jpg)</kbd>
 
-_Plichtfelder sind mit * gekennzeichnet._
+### 6. Eintragen von Organisationskontaktdaten
 
-![BeschreibungsText Neunter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/9md.jpg)
+* Nach Klick auf Organisationskontaktdaten übernehmen (9) werden Daten der ausgewählten Organisation übernommen
+* Übernommene Daten finden sich bei (10) in den Stammdaten
 
-#### 10. Unter Bilder(13) kann mittels "Drag and Drop" oder Klick auf "Bild auswählen" ein Bild ausgewählt werden. Anschließend das Bild aus dem Explorerfenster suchen(14). Und mit Erstellen(15) bestätigen.
+<kbd>![BeschreibungsText Sechster Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/6md.jpg)</kbd>
 
-![BeschreibungsText ZehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/10md.jpg)
+### 7. Kategorie auswählen
 
-### 11. Das erstellte Bild kann mit “Löschen”(16) auch nachträglich entfernt werden oder mit Klick auf “Bearbeiten”(17) geändert werden. Es können auch weitere Bilder nach dem selben Schema hochgeladen werden(18).
+* Die Kategorie kann mittels Dropdown-Menü (10) ausgewählt werden
 
-![BeschreibungsText ElfterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/11md.jpg)
+<kbd>![BeschreibungsText Siebter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/7md.jpg)</kbd>
 
-### 12. In dem Menüpunkt Termine(19) wird für die zu erstellende Aktivität der Turnus festgelegt(20). Mit Klick auf “Termine erstellen”(21) wird der Termin übernommen.
+### 8. Zielgruppe(n) auswählen
 
-![BeschreibungsText ZwölfterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/12md.jpg)
+* Eine oder mehrere Zielgruppen können mittels Dropdown-Menü (11) ausgewählt werden, hierbei ist eine Mehrfachauswahl möglich
 
-### 13. Zur Kontrolle wird der erstellte Termin im Pflichtfeld “Termine”(22) nun angezeigt und kann mit Klick auf "X" gelöscht werden. Mit “Weiter”(23) geht es zum letzten Punkt.
+<kbd>![BeschreibungsText Achter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/8md.jpg)</kbd>
 
-![BeschreibungsText DreizehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/13md.jpg)
+### 9. Adressdaten eintragen
 
-### 14. Unter dem Menüpunkt Übersetzungen(24) kann die Sprache(25) festegelgt werden.
+* Unter Adresse (12) können die Adressdaten eingetragen werden
 
-![BeschreibungsText VierzehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/14md.jpg)
+<kbd>![BeschreibungsText Neunter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/9md.jpg)</kbd>
 
-### 15. Mit Klick auf Übernehmen(26) wird die Aktivität erstellt.
+#### 10. Bild auswählen
 
-![BeschreibungsText FünfzehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/15md.jpg)
+* Unter Bilder (13) kann mittels "Drag and Drop" oder Klick auf "Bild auswählen" ein Bild ausgewählt werden
+* Anschließend das Bild aus dem Explorerfenster suchen (14)
+* Mit Erstellen (15) bestätigen
+
+<kbd>![BeschreibungsText ZehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/10md.jpg)</kbd>
+
+### 11. Bild bearbeiten
+
+* Das erstellte Bild kann mit “Löschen” (16) nachträglich entfernt werden 
+* Das erstellte Bild kann mit “Bearbeiten” (17) geändert werden
+* Es können auch weitere Bilder nach dem selben Schema hochgeladen werden (18)
+
+<kbd>![BeschreibungsText ElfterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/11md.jpg)</kbd>
+
+### 12. Termin erstellen 
+
+* In dem Menüpunkt Termine (19) wird für die zu erstellende Aktivität der Turnus festgelegt 
+* Termindaten werden unter (20) eingetragen 
+* Mit Klick auf “Termine erstellen” (21) wird der Termin übernommen
+
+<kbd>![BeschreibungsText ZwölfterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/12md.jpg)</kbd>
+
+### 13. Termin bearbeiten
+
+* Zur Kontrolle wird der erstellte Termin im Pflichtfeld “Termine”(22) angezeigt und kann mit Klick auf "X" gelöscht werden.
+* Mit “Weiter” (23) besätigen
+
+<kbd>![BeschreibungsText DreizehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/13md.jpg)</kbd>
+
+### 14. Übersetzung und Sprache auswählen
+
+* Unter dem Menüpunkt Übersetzungen (24) können Sprache und Übersetzungen festegelgt werden
+* Die Auswahl der Sprache erfolgt über ein DropDown-Menü (25)
+
+<kbd>![BeschreibungsText VierzehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/14md.jpg)</kbd>
+
+### 15. Aktivität übernehmen
+
+* Mit Klick auf Übernehmen (26) wird die Aktivität erstellt
+
+<kbd>![BeschreibungsText FünfzehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/15md.jpg)</kbd>
