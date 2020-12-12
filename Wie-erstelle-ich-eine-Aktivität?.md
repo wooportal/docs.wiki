@@ -59,6 +59,7 @@
 ### 9. Adressdaten eintragen
 
 * Unter Adresse (12) können die Adressdaten eingetragen werden
+* Mit Weiter (13) bestätigen
 
 <kbd>![BeschreibungsText Neunter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/9md.jpg)</kbd>
 
