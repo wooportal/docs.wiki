@@ -32,7 +32,7 @@
 
 * Unter Bilder (5) werden Organisationsbilder verwaltet
 * Mittels "Drag and Drop" oder Klick (6) kann ein Bild ausgewählt werden
-* Das gewünschte Bild aus dem Explorerfenster suchen (7).
+* Das gewünschte Bild aus dem Explorerfenster suchen (7)
 
 <kbd>![BeschreibungsText Fünfter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/5md.jpg)</kbd>
 
