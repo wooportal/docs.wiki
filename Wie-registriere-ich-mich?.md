@@ -1,21 +1,38 @@
-### 1. Zunächst unten rechts auf Anmelden(1) klicken. Als nächstes erscheint die Anmelde-Maske(2). Nun kann auf Registrieren(3) geklickt werden.
+### Voraussetzungen
 
-![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/registerUser/1md.jpg)
+* Keine Voraussetzungen
 
-### 2. In der Registrier-Maske(4) können nun Benutzerdaten eingetragen werden.
+***
 
-![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/registerUser/2md.jpg)
+### 1. Anmelden
 
-### 3. Es können bereits vorhandene Organisation im DropDown-Menü(5) ausgewählt werden.
+* Zunächst unten rechts auf Anmelden (1) klicken
+* Als nächstes erscheint die Anmelde-Maske (2)
+* Mit Klick auf Registrieren (3) geht es weiter
 
-_(Mehrfachauswahl ist möglich)_
+<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/registerUser/1md.jpg)</kbd>
 
-![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/registerUser/3md.jpg)
+### 2. Registrier-Maske ausfüllen
 
-### 4. Es gibt zusätzlich die Möglichkeiten über Checkbox-Auswahl - eine Organisation zu erstellen(6) und/ oder Blogger zu werden. Die Registrierung wird abgeschlossen mit Klick auf Registrieren(7).
+* In der Registrier-Maske (4) können nun Benutzerdaten eingetragen werden
 
-![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/registerUser/4md.jpg)
+<kbd>![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/registerUser/2md.jpg)</kbd>
 
-### 5. Nach erfolgreicher Registrierung landet man im erstellten Benutzerkonto(7).
+### 3. Organisation beitreten
 
-![BeschreibungsText Fünfter Schritt](https://github.com/wooportal/docs/blob/master/Images/registerUser/5md.jpg)
+* Es können bereits vorhandene Organisation im DropDown-Menü (5) ausgewählt werden, hierbei ist eine Mehrfachauswahl möglich
+
+<kbd>![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/registerUser/3md.jpg)</kbd>
+
+### 4. Organisation erstellen / Blogger werden
+
+* Es gibt zusätzlich die Möglichkeiten über Checkbox-Auswahl - eine Organisation zu erstellen (6) und/ oder Blogger zu werden
+* Die Registrierung wird abgeschlossen mit Klick auf Registrieren (7)
+
+<kbd>![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/registerUser/4md.jpg)</kbd>
+
+### 5. Abschluss der Registrierung
+
+* Nach erfolgreicher Registrierung landet man im erstellten Benutzerkonto (7)
+
+<kbd>![BeschreibungsText Fünfter Schritt](https://github.com/wooportal/docs/blob/master/Images/registerUser/5md.jpg)</kbd>
