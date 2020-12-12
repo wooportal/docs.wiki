@@ -1,27 +1,40 @@
-_Siehe auch: _Wie werde ich Anbieter_ LINKFEHLT_
+### Voraussetzungen
 
-### 1. Unter Administration (1) den Unterpunkt Organisation (2) auswählen
+* **Rolle:** Mindestens Organisationsadministrator _(siehe auch: [[Welche Rollen gibt es?]])_
 
-![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveMember/1md.jpg)
+***
 
-### 2. Auf Anbieterzulassung (3) klicken. 
+### 1. Organisationsmenü auswählen
 
-(Die Anzahl im blauen Kreis zeigt noch nicht bestätigte Anbieter)
+* Mit Klick auf Administration (1) das Menü aufrufen 
+* Den Unterpunkt Organisation (2) auswählen
 
-![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveMember/2md.jpg)
+<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveMember/1md.jpg)</kbd>
 
-### 3. In dieser Liste sehen Sie Anbieter welche auf Überprüfung warten.
+### 2. Übersicht nicht bestätigter Anbieter
 
-Durch Klick auf (4) kann der Anbieter angenommen oder durch Klick auf (5) abgelehnt werden.
+* Auf den Menüpunkt Anbieterzulassung (3) klicken, die Anzahl im blauen Kreis zeigt noch nicht bestätigte Anbieter
 
-![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveMember/3md.jpg)
+<kbd>![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveMember/2md.jpg)</kbd>
 
-### 4. Der bestätigte Anbieter findet sich im Menüpunkt Anbieter (6) in der Liste der bereits bestätigten Anbietern (7).
+### 3. Bearbeiten der Anbieterzulassung
 
-![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveMember/4md.jpg)
+* In dieser Liste sehen Sie Anbieter welche auf Überprüfung warten
+* Durch Klick auf (4) kann der Anbieter angenommen 
+* Durch Klick auf (5) kann der Anbieter abgelehnt werden
 
-### 5. Mit Klick auf (8) lassen sich Anbieter jederzeit wieder löschen.
+<kbd>![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveMember/3md.jpg)</kbd>
 
-![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveMember/5md.jpg)
- 
-Dies muss zusätzlich durch eine Sicherheitsabfrage bestätigt werden (9).
+### 4. Kontrolle der Anbieter
+
+* Der bestätigte Anbieter findet sich im Menüpunkt Anbieter (6)
+* Dort kann der bestätigte Anbieter (7) zusammen mit allen Anbietern kontrolliert werden
+
+<kbd>![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveMember/4md.jpg)</kbd>
+
+### 5. Löschen eines Anbieters
+
+* Mit Klick auf (8) lassen sich Anbieter jederzeit wieder löschen
+* Löschen muss zusätzlich durch eine Sicherheitsabfrage bestätigt werden (9)
+
+<kbd>![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveMember/5md.jpg)</kbd>
