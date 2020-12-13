@@ -10,6 +10,7 @@
 
 [[Wie lasse ich einen Anbieter zu?]]
 
+[[Wie lasse ich einen Blogger zu?]]
 
 
 
