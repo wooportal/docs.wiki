@@ -1,6 +1,6 @@
 ### Voraussetzungen
 
-* **Rolle:** Mindestens Blogger _(siehe auch: [[Welche Rollen gibt es?]] , [[Wie registriere ich mich?]])_
+* **Rolle:** Mindestens Blogger _(siehe auch: [[Welche Rollen gibt es?]], [[Wie registriere ich mich?]])_
 
 ***
 
@@ -23,13 +23,4 @@
 ### 3. Übersicht der Benutzer
 
 * Der bestätigte Blogger findet sich im Menüpunkt Benutzer (7)
-* Dort kann der zugelassene Blogger (8) zusammen mit allen Benutzern kontrolliert werden
-
-<kbd>![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveBlogger/3md.jpg)</kbd>
-
-### 4. Löschen eines Anbieters
-
-* Mit Klick auf (9) lassen sich Anbieter jederzeit wieder löschen
-* Löschen muss zusätzlich durch eine Sicherheitsabfrage bestätigt werden (10)
-
-<kbd>![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveBlogger/4md.jpg)</kbd>
+* Dort kann der zugel
