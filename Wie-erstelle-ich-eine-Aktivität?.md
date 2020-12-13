@@ -89,7 +89,7 @@
 
 ### 13. Termin bearbeiten
 
-* Zur Kontrolle wird der erstellte Termin im Pflichtfeld “Termine”(22) angezeigt und kann mit Klick auf "X" gelöscht werden.
+* Zur Kontrolle wird der erstellte Termin im Pflichtfeld “Termine” (22) angezeigt und kann mit Klick auf "X" gelöscht werden.
 * Mit “Weiter” (23) besätigen
 
 <kbd>![BeschreibungsText DreizehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/13md.jpg)</kbd>
@@ -97,7 +97,7 @@
 ### 14. Übersetzung und Sprache auswählen
 
 * Unter dem Menüpunkt Übersetzungen (24) können Sprache und Übersetzungen festegelgt werden
-* Die Auswahl der Sprache erfolgt über ein DropDown-Menü (25)
+* Die Auswahl der Sprache erfolgt über ein Drop-Down-Menü (25)
 
 <kbd>![BeschreibungsText VierzehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/14md.jpg)</kbd>
 
