@@ -97,7 +97,7 @@
 ### 14. Übersetzung und Sprache auswählen
 
 * Unter dem Menüpunkt Übersetzungen (24) können Sprache und Übersetzungen festegelgt werden
-* Die Auswahl der Sprache erfolgt über ein Drop-Down-Menü (25)
+* Die Auswahl der Sprache erfolgt über ein DropDown-Menü (25)
 
 <kbd>![BeschreibungsText VierzehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/14md.jpg)</kbd>
 
