@@ -52,20 +52,20 @@
 
 ### 8. Video bearbeiten
 
-* Man kann nach diesem Schema auch mehrere Videos/ Bilder hinzufügen (12) bzw. bearbeiten 
+* Man kann nach diesem Schema auch mehrere Videos bzw. Bilder hinzufügen (12) bzw. bearbeiten 
 
 <kbd>![BeschreibungsText Achter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/8md.jpg)</kbd>
 
 ### 9. Übersetzung und Sprache auswählen
 
 * Unter dem Menüpunkt Übersetzungen (13) kann die Sprache der Organisation festegelgt werden
-* Die Auswahl der Sprache (14) erfolgt über DropDown-Menü
+* Die Auswahl der Sprache (14) erfolgt über Dropdown-Menü
 
 <kbd>![BeschreibungsText Neunte Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/9md.jpg)</kbd>
 
 ### 10. Sprache auswählen
 
-* Die Auswahl der Sprache (15) erfolgt über DropDown-Menü
+* Die Auswahl der Sprache (15) erfolgt über Dropdown-Menü
 
 <kbd>![BeschreibungsText Zehnter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/10md.jpg)</kbd>
 
