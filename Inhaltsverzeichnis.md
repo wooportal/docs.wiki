@@ -8,6 +8,8 @@
 
 [[Wie erstelle ich eine Organisation?]]
 
+[[Wie erstelle ich eine Kategorie?]]
+
 [[Wie lasse ich einen Anbieter zu?]]
 
 [[Wie lasse ich ein Organisationsmitglied zu?]]
