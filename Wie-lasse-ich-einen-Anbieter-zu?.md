@@ -1,6 +1,6 @@
 ### Voraussetzungen
 
-* **Rolle:** Mindestens Organisationsadministrator _(siehe auch: [[Welche Rollen gibt es?]])_
+* **Rolle:** Mindestens Organisationsadministrator _(siehe auch: [[Welche Rollen gibt es?]] , [[Wie lasse ich ein Organisationsmitglied zu?]])_
 
 ***
 
