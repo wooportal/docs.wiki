@@ -25,6 +25,11 @@
 * Der bestätigte Blogger findet sich im Menüpunkt Benutzer (7)
 * Dort kann der zugelassene Blogger eingesehen und kontrolliert werden (8)
 
-<kbd>![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveBlogger/3md.jpg)</kbd>
+<kbd>![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveBlogger/3md.jpg)</kbd>
 
 ### 4. Löschen eines Benutzers
+
+* Mit Klick auf (9) lassen sich Benutzer jederzeit wieder löschen
+* Löschen muss zusätzlich durch eine Sicherheitsabfrage bestätigt werden (10)
+
+<kbd>![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveBlogger/4md.jpg)</kbd>
