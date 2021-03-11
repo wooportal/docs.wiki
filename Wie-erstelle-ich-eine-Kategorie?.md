@@ -4,6 +4,11 @@
 
 ***
 
+### 0. Was sind Kategorien und wie werden die im System genutzt
+
+* Kategorien können frei vergeben werden und dienen der Sortierung für Events
+* Beim Erstellen einer Aktivität kann aus diesen Kategorien gewählt werden
+
 ### 1. Zu Kategorien navigieren
 
 * Mit Klick auf Administration (1) das Menü aufrufen 
@@ -46,6 +51,7 @@
 * Eine passende Farbe für die Kategorie auswählen (13)
 * Im Farbeditor kann nun die Wunschfarbe bestimmt werden (14)
 * Die Farbe mit OK (15) bestätigen
+* Hinweis: Zwei Kategorien dürfen keine gleiche Farbe bzw. Symbol haben
 
 <kbd>![BeschreibungsText Sechster Schritt](https://github.com/wooportal/docs/blob/master/Images/createCategorie/6md.jpg)</kbd>
 
