@@ -1,6 +1,6 @@
 ### Voraussetzungen
 
-* **Rolle:** Mindestens Organisationsadministrator _(siehe auch: [[Welche Rollen gibt es?]], [[Wie lasse ich einen Anbieter zu?]])_
+* **Rolle:** Mindestens Organisationsadministrator _(siehe auch: [[Welche Rollen gibt es?]], [[Wie erstelle ich eine Organisation?]])_
 
 ***
 
