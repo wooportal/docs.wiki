@@ -22,12 +22,14 @@
 
 * Nach Klick auf Benutzerkontaktdaten übernehmen (5) werden Daten des angemeldeten Benutzer in die Maske übernommen
 * Übernommene Daten finden sich bei (6) in den Stammdaten
+* Kontaktdaten sind wichtig, um Interessenten bei Unklarheiten zu unterstützen
 
 <kbd>![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/3md.jpg)</kbd>
 
 ### 4. Organisation auswählen
 
-* Es kann eine vorhandene Organisation kann mittels Dropdown-Menü (7) ausgewählt werden
+* Mittels Dropdown-Menü (7) kann eine vorhandene Organisation ausgewählt werden
+* Es muss eine Organisation ausgewählt werden. Im Namen dieser Organisation wird die Aktivität in der Hauptseite angezeigt
 
 <kbd>![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/4md.jpg)</kbd>
 
@@ -60,6 +62,7 @@
 
 * Unter Adresse (12) können die Adressdaten eingetragen werden
 * Mit Weiter (13) bestätigen
+* Die Geokoordinaten werden anhand der Adresse generiert und diese Geokoordinaten sind wichtig, um die Pins auf der Karte richtig zu setzen
 
 <kbd>![BeschreibungsText Neunter Schritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/9md.jpg)</kbd>
 
@@ -68,6 +71,7 @@
 * Unter Bilder (13) kann mittels "Drag and Drop" oder Klick auf "Bild auswählen" ein Bild ausgewählt werden
 * Anschließend das Bild aus dem Explorerfenster suchen (14)
 * Mit Erstellen (15) bestätigen
+* Bilder werden automatisch zugeschnitten falls zu groß
 
 <kbd>![BeschreibungsText ZehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/10md.jpg)</kbd>
 
@@ -98,6 +102,7 @@
 
 * Unter dem Menüpunkt Übersetzungen (24) können Sprache und Übersetzungen festegelgt werden
 * Die Auswahl der Sprache erfolgt über ein Dropdown-Menü (25)
+* Hinweis: selbst übersetzen ist möglich ansonsten übersetzt das System automatisch in die bestehenden Sprachen
 
 <kbd>![BeschreibungsText VierzehnterSchritt](https://github.com/wooportal/docs/blob/master/Images/createActivity/14md.jpg)</kbd>
 
