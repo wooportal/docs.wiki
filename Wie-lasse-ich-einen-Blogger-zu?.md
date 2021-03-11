@@ -26,3 +26,5 @@
 * Dort kann der zugelassene Blogger eingesehen und kontrolliert werden (8)
 
 <kbd>![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveBlogger/3md.jpg)</kbd>
+
+### 4. Löschen eines Benutzers
