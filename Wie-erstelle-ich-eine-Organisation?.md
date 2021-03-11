@@ -69,12 +69,14 @@
 ### 10. Sprache auswählen
 
 * Die Auswahl der Sprache (15) erfolgt über Dropdown-Menü
-* _(siehe auch: [[Wie erstelle ich eine Aktivität]])_
+* _(siehe auch: [[Wie erstelle ich eine Aktivität?]])_
 
 <kbd>![BeschreibungsText Zehnter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/10md.jpg)</kbd>
 
 ### 11. Organisation übernehmen
 
 * Mit Klick auf Übernehmen (16) wird die Organisation erstellt
+* Hinweis: Die Organisation muss zuerst von Superusern freigeschaltet werden
+* Der Ersteller erhählt eine Mail wenn die Organisation zugelassen wurde
 
 <kbd>![BeschreibungsText Elfter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/11md.jpg)</kbd>
