@@ -7,6 +7,7 @@
 ### 1. Übersicht des Benutzerkontos
 
 * Nach dem Anmelden auf Aktion (1) klicken
+* Alternativ über Klick im Menü unten rechts
 
 <kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/1md.jpg)</kbd>
 
@@ -25,6 +26,7 @@
 ### 4. Organisationsadressdaten eintragen
 
 * Adressdaten (4) eingeben und mit Weiter bestätigen, Pflichtfelder sind mit * gekennzeichnet
+* Geokoordinaten werden anhand der Adresse generiert
 
 <kbd>![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/4md.jpg)</kbd>
 
@@ -47,6 +49,7 @@
 * Im Menüpunkt Videos (9) können ein oder mehrere Videos hinzugefügt werden 
 * Der Videolink wird unter (10) eingetragen
 * Durch Klick auf Erstellen (11) wird das Video eingefügt 
+* Mögliche Plattformen sind: YouTube und Vimeo
 
 <kbd>![BeschreibungsText Siebter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/7md.jpg)</kbd>
 
@@ -66,6 +69,7 @@
 ### 10. Sprache auswählen
 
 * Die Auswahl der Sprache (15) erfolgt über Dropdown-Menü
+* _(siehe auch: [[Wie erstelle ich eine Aktivität]])_
 
 <kbd>![BeschreibungsText Zehnter Schritt](https://github.com/wooportal/docs/blob/master/Images/createOrga/10md.jpg)</kbd>
 
