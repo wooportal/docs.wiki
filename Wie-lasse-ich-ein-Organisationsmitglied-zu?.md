@@ -30,6 +30,7 @@
 * Der bestätigte Anbieter findet sich im Menüpunkt Anbieter (7)
 * Dort kann der bestätigte Anbieter (8) zusammen mit allen Anbietern kontrolliert werden
 * Mit Klick auf (9) lassen sich Anbieter jederzeit wieder löschen
+* Hinweis: zugelassene Anbieter bekommen eine Mail und können ab dann im Namen der Organisation Aktivitäten erstellen
 
 <kbd>![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/aproveOrgaMember/4md.jpg)</kbd>
 
