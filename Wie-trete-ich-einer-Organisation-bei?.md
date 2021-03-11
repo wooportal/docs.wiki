@@ -1,6 +1,7 @@
 ### Voraussetzungen
 
 * **Rolle:** Mindestens Registrierter Benutzer _(siehe auch: [[Wie registriere ich mich?]])_
+* Hinweis: Man kann einer Organisation bereits während der Registrierung beitreten
 
 ***
 
@@ -28,7 +29,9 @@
 ### 4. Übersicht und Kontrolle
 
 * Im Benutzerkonto unter Organisationen (7)
-* Befinden sich alle Organisationen denen der Benutzer beigetreten ist (8)
-* Nach Bestätigung der Organisation schaltet sich der Regler (9) auf zugelassen
+* Befinden sich alle Organisation denen man beigetraten ist (8)
+* Bestätigung des Organisationsadmin ist nötig
+* Nach Bestätigung des Organisationadmins schaltet sich der Regler (9) auf zugelassen
+* Anschließend bekommt man eine Mail, dass man nun Aktivitäten erstellen kann
 
 <kbd>![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/4md.jpg)</kbd>
