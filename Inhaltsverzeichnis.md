@@ -18,6 +18,7 @@
 
 [[Wie kann ich Push-Nachrichten senden?]]
 
+[[Wie erstelle ich einen Blogpost?]]
 
 
 
