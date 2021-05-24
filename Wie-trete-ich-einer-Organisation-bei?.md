@@ -10,21 +10,21 @@
 * Im Benutzerkonto auf Aktionen (1) klicken
 * Auf Organisation beitreten (2) klicken
 
-<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/joinOrga/1md.jpg)</kbd>
+<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/1md.jpg)</kbd>
 
 ### 2. Organisation auswählen
 
 * Mit Klick auf die Auswahlmaske (3)
 * Auswahl der vorhandenen Organisationen (4), hierbei ist eine Mehrfachauswahl möglich
 
-<kbd>![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/joinOrga/2md.jpg)</kbd>
+<kbd>![BeschreibungsText Zweiter Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/2md.jpg)</kbd>
 
 ### 3. Organisationen bestätigen
 
 * Nach der Auswahl ein oder mehrerer Organisationen (5)
 * Muss die Auswahl mit Organisation beitreten (6) bestätigen
 
-<kbd>![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/joinOrga/3md.jpg)</kbd>
+<kbd>![BeschreibungsText Dritter Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/3md.jpg)</kbd>
 
 ### 4. Übersicht und Kontrolle
 
@@ -34,4 +34,4 @@
 * Nach Bestätigung des Organisationadmins schaltet sich der Regler (9) auf zugelassen
 * Anschließend bekommt man eine Mail, dass man nun Aktivitäten erstellen kann
 
-<kbd>![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/joinOrga/4md.jpg)</kbd>
+<kbd>![BeschreibungsText Vierter Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/4md.jpg)</kbd>
