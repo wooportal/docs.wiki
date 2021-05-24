@@ -34,9 +34,17 @@
 
 <kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createTargetGroup/4md.png)</kbd>
 
-### 5. Übersetzungen auswählen
+### 5. Zielgruppenübersicht
 
-* Unter dem Reiter "Übersetzungen" (9) kann eine vorhande Sprache ausgewählt werden
-* Nach Klick auf den Button "Übernehmen" (10) erstellt man die Zielgruppe
+* Unter dem Reiter "Zielgruppe" (11) findet sich eine Übersicht aller Zielgruppen 
+* Als letztes Element die neu erstellte Zielgruppe angezeigt (12)
+* Diese kann mit Klick auf das ensprechende Symbol bearbeitet oder gelöscht werden (13)
 
-<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createTargetGroup/4md.png)</kbd>
+<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createTargetGroup/5md.png)</kbd>
+
+### 6. Zielgruppe löschen
+
+* Mit Klick auf das rote "X" wird folgender Löschdialog aufgerufen (14)
+* Mit Klick auf "Löschen" (15) bestätigt man die Löschung der Zielgruppe
+
+<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createTargetGroup/6md.png)</kbd>
