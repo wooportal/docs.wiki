@@ -9,8 +9,8 @@
 * Thema Push: Thema, das gefolgt wird, hat eine neue Infopage
 * Blogger Push: Blogger, der gefolgt wird, erstellt neuen Blog
 * Superuser Push:
-Superuser können jeden Inhalt (Aktivitäten, Organisation, etc.) mit einer optionalen Nachricht pushen
-Superuser können auch nur Nachrichten
+** Superuser können jeden Inhalt (Aktivitäten, Organisation, etc.) mit einer optionalen Nachricht pushen
+** Superuser können auch nur Nachrichten
 
 ***
 
