@@ -2,6 +2,16 @@
 
 * **Rolle:** Mindestens Anbieter _(siehe auch: [[Welche Rollen gibt es?]])_
 
+**Es gibt verschiedene Arten von Push Nachrichten:**
+ 
+* Activity Reminder Push: 2 x am Tag (12 Uhr und 16 Uhr) Push für alle Aktivitäten, die am selben Tag stattfinden und die gefolgt wurden
+* Organisation Push: Organisation, die gefolgt wurde, erstellt eine neue Aktivität
+* Thema Push: Thema, das gefolgt wird, hat eine neue Infopage
+* Blogger Push: Blogger, der gefolgt wird, erstellt neuen Blog
+* Superuser Push:
+Superuser können jeden Inhalt (Aktivitäten, Organisation, etc.) mit einer optionalen Nachricht pushen
+Superuser können auch nur Nachrichten
+
 ***
 
 ### 1. Zum Menü "Push-Benachrichtungen" navigieren
