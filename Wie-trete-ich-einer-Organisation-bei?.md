@@ -10,7 +10,7 @@
 * Im Benutzerkonto auf Aktionen (1) klicken
 * Auf Organisation beitreten (2) klicken
 
-<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/joinOrga/1md.jpg)</kbd>
+<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/joinOrga/1md.jpg)</kbd>
 
 ### 2. Organisation auswählen
 
