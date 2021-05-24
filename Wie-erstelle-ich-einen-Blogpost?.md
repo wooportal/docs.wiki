@@ -1,6 +1,6 @@
 ### Voraussetzungen
 
-* **Rolle:** Mindestens Blogger_(siehe auch: [[Wie registriere ich mich?]])
+* **Rolle:** Mindestens Blogger _(siehe auch: [[Wie registriere ich mich?]])_
 
 ***
 
