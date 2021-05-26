@@ -4,13 +4,13 @@
 
 **Es gibt verschiedene Arten von Push Nachrichten:**
  
-* **Activity Reminder Push:** 2 x am Tag (12 Uhr und 16 Uhr) Push für alle Aktivitäten, die am selben Tag stattfinden und die gefolgt wurden
-* **Organisation Push:** Organisation, die gefolgt wurde, erstellt eine neue Aktivität
-* **Thema Push:** Thema, das gefolgt wird, hat eine neue Infopage
-* **Blogger Push:** Blogger, der gefolgt wird, erstellt neuen Blog
+* **Activity Reminder Push:** Es werden 2 mal am Tag (12 Uhr und 16 Uhr) Push Nachrichten für alle Aktivitäten, die am selben Tag stattfinden und die gefolgt wurden gesendet
+* **Organisation Push:** Es wird von Organisation, die gefolgt wurde, eine Push Nachricht gesendet, wenn die Organisation eine neue Aktivität erstellt
+* **Thema Push:** Es wird eine Push Nachricht gesendet wenn das Thema, das gefolgt wird, eine neue Infopage hat
+* **Blogger Push:** Es wird eine Push Nachricht gesendet wenn der Blogger, der gefolgt wird, einen neuen Blog erstellt 
 * **Superuser Push:**
 * * Superuser können jeden Inhalt (Aktivitäten, Organisation, etc.) mit einer optionalen Nachricht pushen
-* * Superuser können auch nur Nachrichten
+* * Superuser können auch nur Nachrichten senden
 
 ***
 
