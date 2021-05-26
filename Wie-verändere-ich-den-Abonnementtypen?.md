@@ -38,20 +38,15 @@
 
 <kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/changeSubscriptiontype/4md.png)</kbd>
 
-### 5. Abonnementtypenübersicht
 
-* Unter dem Reiter "Abonnementtypen" (10) findet sich eine Übersicht aller Abonnementtypen
+### 5. Zu Abonnements navigieren
+
+* Mit Klick auf "BENACHRICHTIGUNGEN" öffnet sich das Abonnementsfenster (10)
 
 <kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/changeSubscriptiontype/5md.png)</kbd>
 
-### 6. Zu Abonnements navigieren
+### 6. Abonnement aktivieren
 
-* Mit Klick auf "BENACHRICHTIGUNGEN" öffnet sich das Abonnementsfenster (11)
+* Mit Klick auf einen der Slider (11) können Abonnements an- bzw. abgewählt werden
 
 <kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/changeSubscriptiontype/6md.png)</kbd>
-
-### 7. Abonnement aktivieren
-
-* Mit Klick auf einen der Slider (12) können Abonnements an- bzw. abgewählt werden
-
-<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/changeSubscriptiontype/7md.png)</kbd>
