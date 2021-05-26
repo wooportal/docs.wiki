@@ -26,3 +26,4 @@
 
 [[Wie erstelle ich ein Schlagwort?]]
 
+[[Wie verändere ich den Abonnementtypen?]]
