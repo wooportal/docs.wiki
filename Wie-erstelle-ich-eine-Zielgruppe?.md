@@ -4,6 +4,11 @@
 
 ***
 
+### 0. Was sind Zielgruppen und wie werden die im System genutzt
+
+* Zielgruppen können frei vergeben werden und dienen der Sortierung für Events
+* Beim Erstellen einer Aktivität kann aus diesen Zielgruppen gewählt werden
+
 ### 1. Zum Zielgruppen Menü navigieren
 
 * Unter dem Administration Menü (1)
