@@ -22,5 +22,7 @@
 
 [[Wie erstelle ich eine Zielgruppe?]]
 
+[[Wie erstelle ich ein Themengebiet?]]
 
+[[Wie erstelle ich ein Schlagwort?]]
 
