@@ -13,6 +13,6 @@
 
 * Mit Klick auf Administration (1) das Menü aufrufen 
 * Den Unterpunkt Taxonomie (2) auswählen
-* Den Unterpunkt Kategorien (3) auswählen
+* Den Unterpunkt Schlagwort (3) auswählen
 
-<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createCategorie/1md.jpg)</kbd>
+<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createKeyword/1md.png)</kbd>
