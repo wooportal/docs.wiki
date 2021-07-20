@@ -27,9 +27,16 @@
 
 <kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createLanguage/3md.png)</kbd>
 
-### 3. Stammdaten eintragen
+### 4. Sprache in der Übersicht finden
 
-* Unter Stammdaten (6) Basisdaten der Sprache eintragen 
-* Um die Sprache zu erstellen auf Übernehmen (7) klicken
+* Unter Sprachen findet sich die erstellte Sprache (8)
+* Diese kann entweder bearbeitet - mit Klick auf den blauen Stift - oder gelöscht (9) werden 
 
-<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createLanguage/3md.png)</kbd>
+<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createLanguage/4md.png)</kbd>
+
+### 5. Sprache löschen
+
+* Mit Klick auf das rote "X" wird folgender Löschdialog aufgerufen (10)
+* Mit Klick auf "Löschen" (11) bestätigt man die Löschung der Sprache
+ 
+<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createLanguage/5md.png)</kbd>
