@@ -27,3 +27,5 @@
 [[Wie erstelle ich ein Schlagwort?]]
 
 [[Wie verändere ich den Abonnementtypen?]]
+
+[[Wie füge ich eine Sprache hinzu?]]
