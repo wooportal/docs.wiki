@@ -1,20 +1,17 @@
 Allgemein:
 
-[[Wie registriere ich mich?]]
+1. [[Wie registriere ich mich?]]
+2. [[Welche Rollen gibt es?]]
+3. [[Wie trete ich einer Organisation bei?]]
+4. [[Wie erstelle ich eine Aktivität?]]
+5. [[Wie erstelle ich eine Organisation?]]
 
-[[Welche Rollen gibt es?]]
-
-[[Wie trete ich einer Organisation bei?]]
-
-[[Wie erstelle ich eine Aktivität?]]
-
-[[Wie erstelle ich eine Organisation?]]
-
-[[Wie erstelle ich eine Kategorie?]]
 
 Admistration:
 
 [[Wie lasse ich einen Anbieter zu?]]
+[[Wie erstelle ich eine Kategorie?]]
+
 
 [[Wie lasse ich ein Organisationsmitglied zu?]]
 
