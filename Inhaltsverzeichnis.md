@@ -29,3 +29,5 @@
 [[Wie verändere ich den Abonnementtypen?]]
 
 [[Wie füge ich eine Sprache hinzu?]]
+
+[[Wie kann ich Adressen bearbeiten?]]
