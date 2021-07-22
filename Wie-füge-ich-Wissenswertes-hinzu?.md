@@ -39,7 +39,7 @@
 ### 5. Erstellten Eintrag finden
 
 * Unter der Wissenswertesübersicht findet sich der erstellte Eintrag wieder (10)
-* Dieser kann "Geteilt" (Papierflieger), "Bearbeitet" (blauer Stift) oder gelöscht werden (rotes "X") (11)
+* Dieser kann "Pushen" (Papierflieger), "Bearbeitet" (blauer Stift) oder gelöscht werden (rotes "X") (11)
 
 <kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createInfopage/5md.png)</kbd>
 
@@ -50,9 +50,16 @@
 
 <kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createInfopage/6md.png)</kbd>
 
-### 6. Erstellten Eintrag löschen
+### 7. Erstellten Eintrag unter Wissenswertes finden
 
-* Mit Klick auf das rote "X" wird folgender Löschdialog aufgerufen (12)
-* Mit Klick auf "Löschen" (13) bestätigt man die Löschung des Wissenwertes Eintrag
+* Mit Klick auf Wissenwertes (14) zum Eintrag navigieren
+* Der erstellte Eintrag (15) findet sich unter der ausgewählten Kategorie "FAQ" wieder 
 
-<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createInfopage/6md.png)</kbd>
+<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createInfopage/7md.png)</kbd>
+
+### 8. Details Anzeigen
+
+* Mit Klick auf den Eintrag (16) gelangt man zur Detailüberischt
+* Man kann den Eintrag "Pushen" (Papierflieger), "Teilen" (Verbindungen) oder liken (Herz) (17)
+
+<kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createInfopage/8md.png)</kbd>
