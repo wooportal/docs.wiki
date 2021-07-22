@@ -1,3 +1,5 @@
+Allgemein:
+
 [[Wie registriere ich mich?]]
 
 [[Welche Rollen gibt es?]]
@@ -9,6 +11,8 @@
 [[Wie erstelle ich eine Organisation?]]
 
 [[Wie erstelle ich eine Kategorie?]]
+
+Admistration:
 
 [[Wie lasse ich einen Anbieter zu?]]
 
@@ -37,3 +41,5 @@
 [[Wie kann ich Einträge löschen?]]
 
 [[Wie füge ich Wissenswertes hinzu?]]
+
+[[Wie kann ich die Statistiken nutzen?]]
