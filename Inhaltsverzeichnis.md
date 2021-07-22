@@ -35,3 +35,5 @@
 [[Wie kann ich Basisdaten konfigurieren?]]
 
 [[Wie kann ich Einträge löschen?]]
+
+[[Wie füge ich Wissenswertes hinzu?]]
