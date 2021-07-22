@@ -31,3 +31,5 @@
 [[Wie füge ich eine Sprache hinzu?]]
 
 [[Wie kann ich Adressen bearbeiten?]]
+
+[[Wie kann ich Basisdaten konfigurieren?]]
