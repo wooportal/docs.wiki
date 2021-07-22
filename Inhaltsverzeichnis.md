@@ -5,38 +5,22 @@ Allgemein:
 3. [[Wie trete ich einer Organisation bei?]]
 4. [[Wie erstelle ich eine Aktivität?]]
 5. [[Wie erstelle ich eine Organisation?]]
+6. [[Wie kann ich Push-Nachrichten senden?]]
+7. [[Wie erstelle ich einen Blogpost?]]
 
+Administration:
 
-Admistration:
-
-[[Wie lasse ich einen Anbieter zu?]]
-[[Wie erstelle ich eine Kategorie?]]
-
-
-[[Wie lasse ich ein Organisationsmitglied zu?]]
-
-[[Wie lasse ich einen Blogger zu?]]
-
-[[Wie kann ich Push-Nachrichten senden?]]
-
-[[Wie erstelle ich einen Blogpost?]]
-
-[[Wie erstelle ich eine Zielgruppe?]]
-
-[[Wie erstelle ich ein Themengebiet?]]
-
-[[Wie erstelle ich ein Schlagwort?]]
-
-[[Wie verändere ich den Abonnementtypen?]]
-
-[[Wie füge ich eine Sprache hinzu?]]
-
-[[Wie kann ich Adressen bearbeiten?]]
-
-[[Wie kann ich Basisdaten konfigurieren?]]
-
-[[Wie kann ich Einträge löschen?]]
-
-[[Wie füge ich Wissenswertes hinzu?]]
-
-[[Wie kann ich die Statistiken nutzen?]]
+1. [[Wie lasse ich einen Anbieter zu?]]
+2. [[Wie erstelle ich eine Kategorie?]]
+3. [[Wie lasse ich ein Organisationsmitglied zu?]]
+4. [[Wie lasse ich einen Blogger zu?]]
+5. [[Wie erstelle ich eine Zielgruppe?]]
+6. [[Wie erstelle ich ein Themengebiet?]]
+7. [[Wie erstelle ich ein Schlagwort?]]
+8. [[Wie verändere ich den Abonnementtypen?]]
+9. [[Wie füge ich eine Sprache hinzu?]]
+10. [[Wie kann ich Adressen bearbeiten?]]
+11. [[Wie kann ich Basisdaten konfigurieren?]]
+12. [[Wie kann ich Einträge löschen?]]
+13. [[Wie füge ich Wissenswertes hinzu?]]
+14. [[Wie kann ich die Statistiken nutzen?]]
