@@ -33,3 +33,5 @@
 [[Wie kann ich Adressen bearbeiten?]]
 
 [[Wie kann ich Basisdaten konfigurieren?]]
+
+[[Wie kann ich Einträge löschen?]]
