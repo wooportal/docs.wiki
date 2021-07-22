@@ -1,4 +1,6 @@
-Allgemein:
+# WooManual
+
+## Allgemein:
 
 1. [[Wie registriere ich mich?]]
 2. [[Welche Rollen gibt es?]]
@@ -8,7 +10,7 @@ Allgemein:
 6. [[Wie kann ich Push-Nachrichten senden?]]
 7. [[Wie erstelle ich einen Blogpost?]]
 
-Administration:
+## Administration:
 
 1. [[Wie lasse ich einen Anbieter zu?]]
 2. [[Wie erstelle ich eine Kategorie?]]
