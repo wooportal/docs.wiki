@@ -29,3 +29,4 @@ Hier finden sich alle Anleitungen wieder.
 13. [[Wie füge ich Wissenswertes hinzu?]]
 14. [[Wie kann ich die Statistiken nutzen?]]
 15. [[Wie kann ich labels verändern?]]
+16. [[Wie kann ich statischen Inhalt verändern?]]
