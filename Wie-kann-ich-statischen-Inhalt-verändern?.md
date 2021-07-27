@@ -24,7 +24,7 @@
 
 * Den gewünschten Inhalt eintragen (6)
 * Mit Klick auf Übernehmen (7) bestätigen
-_* Analog können Impressum und Rechtliche Hinweise (8) mit Schritt 2. und 3. verändert werden_
+* _Analog können Impressum und Rechtliche Hinweise (8) mit Schritt 2. und 3. verändert werden_
 
 <kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/modifyStaticContent/3md.png)</kbd>
 
