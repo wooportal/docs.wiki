@@ -28,3 +28,4 @@ Hier finden sich alle Anleitungen wieder.
 12. [[Wie kann ich Einträge löschen?]]
 13. [[Wie füge ich Wissenswertes hinzu?]]
 14. [[Wie kann ich die Statistiken nutzen?]]
+15. [[Wie kann ich labels verändern?]]
