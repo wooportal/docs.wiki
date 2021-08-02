@@ -31,6 +31,7 @@
 
 * Unter Sprachen findet sich die erstellte Sprache (8)
 * Diese kann entweder bearbeitet - mit Klick auf den blauen Stift - oder gelöscht (9) werden 
+* Nachdem die Sprache hinzugefügt wurde, können Aktivitäten ab diesem Zeitpunkt automatisch in diese Sprache übersetzt. Um bestehende Aktivitäten in die Sprache zu übersetzen, müssen diese bearbeitet werden. 
 
 <kbd>![BeschreibungsText Erster Schritt](https://github.com/wooportal/docs/blob/master/Images/createLanguage/4md.png)</kbd>
 
